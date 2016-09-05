@@ -1,1 +1,1 @@
-Welcome to the iim80110-3d-mallintamisen-perusteet wiki!
+- [Kurssikuvaus ja arviointi](https://github.com/JAMK-IT/iim80110-3d-mallintamisen-perusteet/wiki/kurssikuvaus)
