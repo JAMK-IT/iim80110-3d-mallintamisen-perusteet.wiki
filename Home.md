@@ -1,2 +1,2 @@
 - [Kurssikuvaus ja arviointi](https://github.com/JAMK-IT/iim80110-3d-mallintamisen-perusteet/wiki/kurssikuvaus)
-- [Linkkejä]((https://github.com/JAMK-IT/iim80110-3d-mallintamisen-perusteet/wiki/Linkkej%C3%A4)
+- [Linkkejä](https://github.com/JAMK-IT/iim80110-3d-mallintamisen-perusteet/wiki/Linkkej%C3%A4)
