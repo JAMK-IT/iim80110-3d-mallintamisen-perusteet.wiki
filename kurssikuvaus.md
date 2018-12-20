@@ -4,6 +4,10 @@
 
 Opiskelija ymmärtää 3D-mallinnuksen käyttöalueet ja perusmenetelmät sekä osaa suunnitella ja toteuttaa valitun aihealueen 3D-mallin, joka julkaistaan eri käyttötarkoituksiin.
 
+## Laajuus
+
+Kurssi on 5 opintopistettä. Se tarkoittaa yhteensä 137,5 tuntia työtä.
+
 ## Sisältö
 
 - 3D -mallinnuksen perusteet 
